@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">빌려줘</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">홈</string>
+    <string name="nav_chat">채팅</string>
+    <string name="nav_profile">프로필</string>
+
+    <!-- Home Screen -->
+    <string name="register_request">렌탈 요청 등록하기</string>
+    <string name="filter_all">전체</string>
+    <string name="filter_urgent">긴급</string>
+    <string name="filter_my_building">내 건물</string>
+    <string name="filter_electronics">전자기기</string>
+
+    <!-- Request Dialog -->
+    <string name="dialog_title">렌탈 요청 등록</string>
+    <string name="hint_item">필요한 물건</string>
+    <string name="hint_duration">필요한 시간</string>
+    <string name="hint_location">현재 위치</string>
+    <string name="dialog_submit">등록하기</string>
+    <string name="dialog_cancel">취소</string>
+    <string name="dialog_info">💡 같은 학과 학우들에게만 알림이 전송됩니다</string>
+
+    <!-- Card Actions -->
+    <string name="btn_help">도와주기</string>
+    <string name="btn_chat">채팅</string>
+    <string name="btn_delete">삭제</string>
+
+    <!-- Profile -->
+    <string name="profile_verify">학생증 인증하기</string>
+    <string name="stat_help_given">도움 준 횟수</string>
+    <string name="stat_help_received">도움 받은 횟수</string>
+    <string name="stat_trust_score">신뢰도</string>
+    <string name="recent_activity">최근 활동</string>
+    <string name="badges">획득한 배지</string>
+
+    <!-- Empty States -->
+    <string name="empty_chat">아직 채팅이 없습니다\n\n렌탈 요청에 응답하면\n채팅이 시작됩니다</string>
+    <string name="empty_activity">아직 활동 내역이 없습니다\n\n렌탈을 완료하면\n여기에 표시됩니다</string>
+
+    <!-- Time -->
+    <string name="time_just_now">방금 전</string>
+    <string name="time_minutes_ago">%d분 전</string>
+    <string name="time_hours_ago">%d시간 전</string>
+    <string name="time_days_ago">%d일 전</string>
+
+    <!-- Status -->
+    <string name="status_urgent">긴급</string>
+    <string name="status_completed">완료</string>
+</resources>
